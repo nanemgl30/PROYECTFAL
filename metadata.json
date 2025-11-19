@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Fundacion Alejandro Londoño Management",
+  "description": "An internal web application for clinic employees to manage patient appointments and specialist schedules. Features role-based access for scheduling agents and agenda administrators.",
+  "requestFramePermissions": []
+}
